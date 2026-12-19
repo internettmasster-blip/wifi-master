@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>uPure — Strategic Brand & Growth Studio</title>
+<style>
+  :root{--bg:#F6F7FB;--ink:#0B0F19;--muted:#4B5563;--indigo:#4F46E5;--coral:#F43F5E;--mint:#059669;--wa:#25D366;--card:#FFFFFF;--line:#E5E7EB}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
+  .glow{position:fixed;top:-140px;right:-140px;width:480px;height:480px;background:radial-gradient(circle,rgba(79,70,229,.16) 0%,rgba(244,63,94,.08) 50%,transparent 70%);pointer-events:none;z-index:-1}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  header{display:flex;justify-content:space-between;align-items:center;padding:18px 0;position:sticky;top:0;background:rgba(246,247,251,.88);backdrop-filter:blur(12px);z-index:30;border-bottom:1px solid var(--line)}
+  .logo{font-weight:900;font-size:22px;letter-spacing:-1px;text-decoration:none;color:var(--ink)}
+  .logo b{color:var(--indigo)}
+  .nav{display:flex;gap:24px;align-items:center}
+  .nav a{text-decoration:none;color:var(--ink);font-weight:600;font-size:14px}
+  .nav a:hover{color:var(--indigo)}
+  .lang{background:var(--ink);color:#fff;border:0;padding:7px 16px;border-radius:99px;font-weight:700;font-size:12px;cursor:pointer}
+  .hero{padding:68px 0 48px}
+  .tag{display:inline-flex;align-items:center;gap:8px;background:#EEF2FF;color:var(--indigo);padding:6px 14px;border-radius:99px;font-size:13px;font-weight:700;margin-bottom:20px}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(5,150,105,.2)}
+  h1{font-size:clamp(38px,6vw,68px);font-weight:900;line-height:1.02;letter-spacing:-2.2px;max-width:920px;margin-bottom:22px}
+  .grad{background:linear-gradient(90deg,var(--indigo),var(--coral));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+  .lead{font-size:19px;color:var(--muted);max-width:650px;margin-bottom:34px}
+  .btn{display:inline-block;background:linear-gradient(135deg,var(--indigo),#4338CA);color:#fff;padding:16px 30px;border-radius:14px;text-decoration:none;font-weight:700;border:0;cursor:pointer;box-shadow:0 12px 24px -6px rgba(79,70,229,.45);transition:.2s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-out{display:inline-block;background:#fff;color:var(--ink);padding:16px 28px;border-radius:14px;text-decoration:none;font-weight:700;border:1.5px solid var(--ink);margin-left:12px;transition:.2s}
+  .btn-out:hover{background:var(--ink);color:#fff}
+  .btn-wa{display:inline-flex;align-items:center;gap:10px;background:var(--wa);color:#fff;padding:15px 28px;border-radius:14px;text-decoration:none;font-weight:700;box-shadow:0 10px 22px -6px rgba(37,211,102,.5);transition:.2s}
+  .btn-wa:hover{background:#1EBE5D;transform:translateY(-2px)}
+  section{padding:52px 0}
+  h2{font-size:clamp(26px,4vw,40px);font-weight:900;letter-spacing:-1.2px;margin-bottom:26px}
+  .bento{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+  .b-6{grid-column:span 6} .b-4{grid-column:span 4} .b-8{grid-column:span 8} .b-3{grid-column:span 3}
+  .card{background:var(--card);padding:28px;border-radius:22px;border:1px solid var(--line);box-shadow:0 6px 24px rgba(11,15,25,.04);transition:.25s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(11,15,25,.08)}
+  .ico{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:12px;font-weight:900;color:#fff;margin-bottom:14px}
+  .i1{background:var(--indigo)} .i2{background:var(--coral)} .i3{background:var(--mint)} .i4{background:#D97706}
+  .card h3{font-size:19px;font-weight:800;margin-bottom:8px}
+  .card p{font-size:14px;color:var(--muted)}
+  .pill-res{display:inline-block;margin-top:14px;padding:6px 12px;border-radius:8px;background:#F3F4F6;font-size:12px;font-weight:700;color:var(--ink)}
+  .dark{background:linear-gradient(145deg,#0B0F19,#1E1B4B);color:#fff;border:0}
+  .dark p{color:#CBD5E1}
+  ul{list-style:none} li{margin-bottom:10px;font-size:14px;padding-left:22px;position:relative}
+  .yes li::before{content:"✓";position:absolute;left:0;color:var(--mint);font-weight:900}
+  .no li::before{content:"✕";position:absolute;left:0;color:var(--coral);font-weight:900}
+  .quiz-box{background:linear-gradient(135deg,#EEF2FF,#FFF1F2);border:1px solid #C7D2FE;padding:32px;border-radius:24px}
+  .q-opt{display:flex;align-items:center;gap:10px;background:#fff;padding:12px 16px;border-radius:12px;margin-bottom:10px;cursor:pointer;font-size:14px;font-weight:600;border:1px solid var(--line)}
+  .q-opt:hover{border-color:var(--indigo)}
+  .ava{width:88px;height:88px;border-radius:20px;background:linear-gradient(135deg,var(--coral),var(--indigo));color:#fff;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:900;margin-bottom:16px}
+  input,textarea{width:100%;padding:14px;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;font:inherit;background:#fff}
+  footer{border-top:1px solid var(--line);padding:32px 0;margin-top:32px;font-size:14px;color:var(--muted)}
+  .f-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+  .f-links{display:flex;gap:20px;flex-wrap:wrap}
+  .f-links a{color:var(--ink);text-decoration:none;font-weight:600}
+  @media(max-width:860px){.b-6,.b-4,.b-8,.b-3{grid-column:span 12}.nav a{display:none}.btn-out{margin:10px 0 0 0}}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<div class="wrap">
+  <header>
+    <a href="#" class="logo">uPure<b>.</b></a>
+    <nav class="nav">
+      <a href="#process" data-en="Process" data-ru="Этапы">Process</a>
+      <a href="#fit" data-en="Fit" data-ru="Критерии">Fit</a>
+      <a href="#cases" data-en="Cases" data-ru="Кейсы">Cases</a>
+      <a href="#quiz" data-en="Brand Test" data-ru="Экспресс-тест">Brand Test</a>
+      <button class="lang" onclick="toggleLang()" id="lBtn">RU</button>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="tag"><span class="dot"></span><span data-en="Brand Strategy Studio • Sydney & Global" data-ru="Студия бренд-стратегии • Сидней и весь мир">Brand Strategy Studio • Sydney & Global</span></div>
+    <h1 data-en="Your rules. Your rise. Strategy that brings real clients." data-ru="Ваши правила. Ваш рост. Стратегия, которая приводит клиентов.">Your rules. Your rise. <span class="grad">Strategy</span> that brings real clients.</h1>
+    <p class="lead" data-en="I interview your buyers, build a crystal-clear growth plan in plain words, and execute it with you — before you spend money on design." data-ru="Опрашиваю ваших клиентов, собираю чёткий план продвижения простым языком и внедряю его вместе с вами — до затрат на дизайн.">I interview your buyers, build a crystal-clear growth plan in plain words, and execute it with you — before you spend money on design.</p>
+    <a href="#book" class="btn" data-en="Book Free 20-min Audit" data-ru="Бесплатный разбор (20 мин)">Book Free 20-min Audit</a>
+    <a href="#quiz" class="btn-out" data-en="Run 30-sec Brand Check" data-ru="Проверить бренд за 30 сек">Run 30-sec Brand Check</a>
+  </div>
+
+  <section>
+    <h2 data-en="Why pretty logos fail to convert" data-ru="Почему красивый логотип не приносит продаж">Why pretty logos fail to convert</h2>
+    <div class="bento">
+      <div class="card b-4"><div class="ico i2">!</div><h3 data-en="Blurry Pitch" data-ru="Размытый оффер">Blurry Pitch</h3><p data-en="You have polished visuals, yet your team still struggles to explain in one sharp line why clients should pick you." data-ru="Есть презентация и сайт, но команда всё ещё не может одной яркой фразой объяснить, почему выбрать нужно вас.">You have polished visuals, yet your team still struggles to explain in one sharp line why clients should pick you.</p></div>
+      <div class="card b-4"><div class="ico i1">?</div><h3 data-en="Hidden Edge" data-ru="Неочевидная выгода">Hidden Edge</h3><p data-en="Your work delivers strong results, but prospects can't see your real advantage over competitors." data-ru="Вы даёте сильный результат, но покупатели не видят вашего реального отличия от конкурентов.">Your work delivers strong results, but prospects can't see your real advantage over competitors.</p></div>
+      <div class="card b-4"><div class="ico i4">⏸</div><h3 data-en="Stalled Growth" data-ru="Паузы в маркетинге">Stalled Growth</h3><p data-en="Without a clear owner and roadmap, outreach and content freeze the moment client delivery gets busy." data-ru="Без чёткого плана и ответственного соцсети и привлечение замирают при первой операционной загрузке.">Without a clear owner and roadmap, outreach and content freeze the moment client delivery gets busy.</p></div>
+    </div>
+  </section>
+
+  <section id="process">
+    <h2 data-en="One system. Four sequential steps." data-ru="Одна система. Четыре шага к росту.">One system. Four sequential steps.</h2>
+    <div class="bento">
+      <div class="card b-3"><div class="ico i1">01</div><h3 data-en="Buyer Insights" data-ru="Клиенты и рынок">Buyer Insights</h3><p data-en="Customer interviews, surveys, and competitor review." data-ru="Глубинные интервью с покупателями, опросы и аудит ниши.">Customer interviews, surveys, and competitor review.</p><span class="pill-res" data-en="→ Why buyers say yes" data-ru="→ Причины выбора">→ Why buyers say yes</span></div>
+      <div class="card b-3"><div class="ico i2">02</div><h3 data-en="Channel Plan" data-ru="План каналов">Channel Plan</h3><p data-en="Where to show up, SEO, targeted ads, and content rhythm." data-ru="Выбор каналов, SEO, таргет и ритм коммуникаций.">Where to show up, SEO, targeted ads, and content rhythm.</p><span class="pill-res" data-en="→ 12-month roadmap" data-ru="→ План на 12 месяцев">→ 12-month roadmap</span></div>
+      <div class="card b-3"><div class="ico i3">03</div><h3 data-en="Voice & Hook" data-ru="Голос и смыслы">Voice & Hook</h3><p data-en="Core positioning, tagline, and tone grounded in facts." data-ru="Позиционирование, слоган и тональность на базе фактов.">Core positioning, tagline, and tone grounded in facts.</p><span class="pill-res" data-en="→ Messaging guide" data-ru="→ Гайд по смыслам">→ Messaging guide</span></div>
+      <div class="card b-3"><div class="ico i4">04</div><h3 data-en="Visual System" data-ru="Визуальный стиль">Visual System</h3><p data-en="Logo, palette, typography, and templates built last." data-ru="Логотип, цвета, шрифты и шаблоны строго после стратегии.">Logo, palette, typography, and templates built last.</p><span class="pill-res" data-en="→ Brandbook & kits" data-ru="→ Брендбук и шаблоны">→ Brandbook & kits</span></div>
+    </div>
+  </section>
+
+  <section id="fit">
+    <h2 data-en="Is it the right fit?" data-ru="Подойдёт ли вам этот формат?">Is it the right fit?</h2>
+    <div class="bento">
+      <div class="card b-6 yes">
+        <h3 data-en="Yes, if you want:" data-ru="Да, если вам нужно:">Yes, if you want:</h3>
+        <ul>
+          <li data-en="Align website, sales team, and socials around one clear hook." data-ru="Связать сайт, продажи и соцсети вокруг сильного оффера.">Align website, sales team, and socials around one clear hook.</li>
+          <li data-en="Enter a new market or launch an offer without guesswork." data-ru="Выйти на новый рынок или запустить продукт без слепых гипотез.">Enter a new market or launch an offer without guesswork.</li>
+          <li data-en="A hands-on partner who builds with you, not a dusty PDF." data-ru="Партнёр-практик во внедрение, а не отчёт «в стол».">A hands-on partner who builds with you, not a dusty PDF.</li>
+        </ul>
+      </div>
+      <div class="card b-6 dark no">
+        <h3 data-en="No, if you want:" data-ru="Нет, если вы ищете:">No, if you want:</h3>
+        <ul>
+          <li data-en="Just a quick logo makeover without rethinking business logic." data-ru="Только быстрый редизайн логотипа без анализа бизнеса.">Just a quick logo makeover without rethinking business logic.</li>
+          <li data-en="Overnight results in 3 weeks (real shifts take 3–6 months)." data-ru="Чудо за 3 недели (системный рост занимает 3–6 месяцев).">Overnight results in 3 weeks (real shifts take 3–6 months).</li>
+          <li data-en="To hand it off completely and never join a workshop." data-ru="Полностью отдать задачу без участия в воркшопах.">To hand it off completely and never join a workshop.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <h2 data-en="Founder & Client Wins" data-ru="Основатель и кейсы клиентов">Founder & Client Wins</h2>
+    <div class="bento">
+      <div class="card b-8 dark">
+        <div class="ava">KE</div>
+        <h3 data-en="Ksenia Efrimidi — Principal Brand Strategist" data-ru="Ксения Ефримиди — ведущий бренд-стратег">Ksenia Efrimidi — Principal Brand Strategist</h3>
+        <p style="margin-top:10px" data-en="Former global sales & key accounts lead at Unilever and Aptar. IESE MBA. Built ventures across Russia, Barcelona, and Sydney. Author of 'Without Evaluation' on behavioral psychology and brand strategy." data-ru="Экс-руководитель глобальных продаж и ключевых клиентов в Unilever и Aptar. MBA бизнес-школы IESE. Опыт запуска проектов в России, Барселоне и Сиднее. Автор книги «Без оценки» о психологии в бренд-стратегии.">Former global sales & key accounts lead at Unilever and Aptar. IESE MBA. Built ventures across Russia, Barcelona, and Sydney. Author of 'Without Evaluation' on behavioral psychology and brand strategy.</p>
+      </div>
+      <div class="card b-4">
+        <p style="color:var(--ink);font-weight:600" data-en="“Built from zero with no roadmap. Ksenia aligned every piece of our presence through focused workshops.”" data-ru="«Стартовали с нуля без дорожной карты. Ксения через воркшопы выстроила единую систему бренда.»">“Built from zero with no roadmap. Ksenia aligned every piece of our presence through focused workshops.”</p>
+        <span class="pill-res">Papapresso • Appliances</span>
+        <p style="color:var(--ink);font-weight:600;margin-top:18px" data-en="“Uncovered hidden market insights, opened new channels, and made our school truly memorable.”" data-ru="«Нашла неочевидные инсайты о рынке, открыла новые каналы и сделала школу заметной.»">“Uncovered hidden market insights, opened new channels, and made our school truly memorable.”</p>
+        <span class="pill-res">Le Petite Prince • Education</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="quiz">
+    <div class="quiz-box bento">
+      <div class="b-6">
+        <div class="tag" style="background:#fff" data-en="Interactive Self-Check" data-ru="Интерактивная проверка">Interactive Self-Check</div>
+        <h2 style="margin-top:10px" data-en="Is your brand message leaking clients?" data-ru="Теряет ли ваш бренд клиентов из-за размытых смыслов?">Is your brand message leaking clients?</h2>
+        <p style="color:var(--muted)" data-en="Tick the statements that apply to your business right now to get an instant strategic diagnosis." data-ru="Отметьте пункты, которые описывают ваш бизнес сейчас, и получите мгновенную рекомендацию.">Tick the statements that apply to your business right now to get an instant strategic diagnosis.</p>
+      </div>
+      <div class="b-6">
+        <label class="q-opt"><input type="checkbox" class="chk" style="width:auto;margin:0"><span data-en="Team members describe what we do differently" data-ru="Сотрудники по-разному объясняют суть продукта">Team members describe what we do differently</span></label>
+        <label class="q-opt"><input type="checkbox" class="chk" style="width:auto;margin:0"><span data-en="Clients mostly come via word-of-mouth, ads stall" data-ru="Клиенты идут по сарафану, а реклама не окупается">Clients mostly come via word-of-mouth, ads stall</span></label>
+        <label class="q-opt"><input type="checkbox" class="chk" style="width:auto;margin:0"><span data-en="We haven't interviewed buyers in the last 6 months" data-ru="Мы не проводили интервью с клиентами последние полгода">We haven't interviewed buyers in the last 6 months</span></label>
+        <button class="btn" style="width:100%;margin-top:8px" onclick="calcQuiz()" data-en="See My Diagnosis" data-ru="Показать результат">See My Diagnosis</button>
+        <p id="qRes" style="margin-top:14px;font-weight:700;color:var(--indigo)"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="book">
+    <div class="bento">
+      <div class="card b-6">
+        <div class="tag" data-en="Free 20-min Session" data-ru="Бесплатный разбор 20 мин">Free 20-min Session</div>
+        <h2 style="margin-top:10px" data-en="Book your Brand Read" data-ru="Запишитесь на Brand Read">Book your Brand Read</h2>
+        <p style="margin-bottom:24px" data-en="I'll review your brand beforehand and highlight what's working, what confuses buyers, and one blind spot you can't see from inside." data-ru="Я заранее изучу ваш сайт и покажу, что работает, что сбивает покупателей с толку, и одну слепую зону, которую не видно изнутри.">I'll review your brand beforehand and highlight what's working, what confuses buyers, and one blind spot you can't see from inside.</p>
+        <a href="https://wa.me" target="_blank" class="btn-wa" data-en="Message on WhatsApp" data-ru="Написать в WhatsApp">Message on WhatsApp</a>
+      </div>
+      <form class="card b-6" onsubmit="event.preventDefault();alert('Sent! / Заявка отправлена!')">
+        <input type="text" placeholder="Your Name / Ваше имя" required>
+        <input type="email" placeholder="Work Email / Почта" required>
+        <textarea rows="3" placeholder="Website URL & main goal / Ссылка на сайт и главная задача" required></textarea>
+        <button class="btn" style="width:100%" data-en="Request Free Brand Read" data-ru="Получить бесплатный разбор">Request Free Brand Read</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="f-row">
+      <div><strong>uPure Strategy</strong> • <span data-en="Sydney, NSW, Australia" data-ru="Сидней, Австралия">Sydney, NSW, Australia</span></div>
+      <div class="f-links">
+        <a href="https://wa.me" target="_blank">WhatsApp</a>
+        <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+        <a href="mailto:hello@upure.space">hello@upure.space</a>
+        <a href="#" data-en="Privacy Policy" data-ru="Политика конфиденциальности">Privacy Policy</a>
+      </div>
+      <div>© 2026 uPure Strategy</div>
+    </div>
+  </footer>
+</div>
+
+<script>
+  let lang='en';
+  function toggleLang(){
+    lang=lang==='en'?'ru':'en';
+    document.getElementById('lBtn').textContent=lang==='en'?'RU':'EN';
+    document.querySelectorAll('[data-en]').forEach(el=>el.textContent=el.dataset[lang]);
+  }
+  function calcQuiz(){
+    const n=document.querySelectorAll('.chk:checked').length;
+    const out=document.getElementById('qRes');
+    if(lang==='en'){
+      out.textContent=n>=2?'High priority: Start with Phase 01 & 03 (Buyer Insights & Core Positioning) before spending on ads or redesign.':'Solid base! A 20-min Brand Read will help sharpen your channel roadmap for the next 12 months.';
+    }else{
+      out.textContent=n>=2?'Высокий приоритет: начните с этапов 01 и 03 (интервью с клиентами и упаковка смыслов) до вложений в рекламу и дизайн.':'Хорошая база! На 20-минутном разборе подсветим точки роста и каналы масштабирования на год.';
+    }
+  }
+</script>
+</body>
+</html>
