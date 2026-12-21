@@ -1,293 +1,194 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Репетитор по русскому языку — Елена Смирнова</title>
-    <style>
-        body {
-            margin: 0;
-            padding: 0;
-            font-family: Arial, sans-serif;
-            background-color: #E5E7EB;
-            color: #1F2937;
-            line-height: 1.6;
-        }
-        .wrap {
-            max-width: 1000px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-
-        /* Анимация живой вставки */
-        @keyframes goldShimmer {
-            0% { left: -100%; }
-            25% { left: 120%; }
-            100% { left: 120%; }
-        }
-        .author-banner {
-            position: relative;
-            overflow: hidden;
-            background: linear-gradient(135deg, #FFFBEB 0%, #FEF3C7 100%);
-            border: 1px solid #F59E0B;
-            color: #78350F;
-            padding: 12px 20px;
-            border-radius: 10px;
-            margin-bottom: 18px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 10px;
-            font-size: 14px;
-            box-shadow: 0 4px 12px rgba(245, 158, 11, 0.15);
-        }
-        .author-banner::after {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: -100%;
-            width: 50%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.8), transparent);
-            transform: skewX(-25deg);
-            animation: goldShimmer 5s infinite;
-            pointer-events: none;
-        }
-        .author-btn {
-            background-color: #D97706;
-            color: #FFFFFF;
-            padding: 7px 14px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 13px;
-        }
-        .author-btn:hover {
-            background-color: #B45309;
-        }
-
-        .top-bar {
-            background-color: #1E3A8A;
-            color: #FFFFFF;
-            padding: 15px 20px;
-            border-radius: 10px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-bottom: 30px;
-        }
-        .top-bar a {
-            color: #FFFFFF;
-            text-decoration: none;
-            font-weight: bold;
-        }
-        .top-contacts {
-            display: flex;
-            align-items: center;
-            gap: 20px;
-            flex-wrap: wrap;
-        }
-        .hero-block {
-            background-color: #FFFFFF;
-            padding: 40px;
-            border-radius: 12px;
-            margin-bottom: 30px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
-        }
-        .hero-flex {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 30px;
-        }
-        .hero-photo {
-            width: 240px;
-            height: 290px;
-            border-radius: 10px;
-            overflow: hidden;
-            flex-shrink: 0;
-            background-color: #D1D5DB;
-        }
-        .hero-photo img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-        h1, h2, h3 {
-            color: #1E3A8A;
-            margin-top: 0;
-        }
-        .btn {
-            display: inline-block;
-            background-color: #D97706;
-            color: #FFFFFF;
-            padding: 12px 24px;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: bold;
-            margin: 5px;
-        }
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 20px;
-            margin-bottom: 30px;
-        }
-        .card {
-            background-color: #FFFFFF;
-            padding: 25px;
-            border-radius: 12px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
-        }
-        .price {
-            font-size: 20px;
-            font-weight: bold;
-            color: #1E3A8A;
-            margin: 15px 0;
-        }
-        .score-tag {
-            display: inline-block;
-            background-color: #DCFCE7;
-            color: #166534;
-            padding: 3px 8px;
-            border-radius: 6px;
-            font-size: 13px;
-            font-weight: bold;
-            margin-bottom: 10px;
-        }
-        .contact-block {
-            background-color: #1E3A8A;
-            color: #FFFFFF;
-            padding: 35px;
-            border-radius: 12px;
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        .contact-block h2 {
-            color: #FFFFFF;
-        }
-        .phone-big {
-            display: block;
-            font-size: 24px;
-            font-weight: bold;
-            color: #FBBF24;
-            text-decoration: none;
-            margin: 15px 0 20px;
-        }
-        .footer {
-            background-color: #FFFFFF;
-            padding: 20px;
-            border-radius: 12px;
-            text-align: center;
-            color: #4B5563;
-            font-size: 14px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-        }
-        .footer a {
-            color: #1E3A8A;
-            font-weight: bold;
-            text-decoration: none;
-        }
-        @media (max-width: 700px) {
-            .hero-flex {
-                flex-direction: column-reverse;
-                text-align: center;
-            }
-            .top-bar {
-                justify-content: center;
-                text-align: center;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wi-Fi Мастер — помощник по домашнему интернету</title>
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--border:#334155;--text:#f8fafc;--muted:#94a3b8;--primary:#38bdf8;--ok:#22c55e;--warn:#f59e0b;--bad:#ef4444;--r:16px}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;font-size:17px;padding-bottom:40px}
+header{padding:16px;text-align:center;border-bottom:1px solid var(--border)}
+header h1{font-size:1.3rem}
+header p{color:var(--muted);font-size:.9rem;margin-top:4px}
+main{max-width:640px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:18px;margin-bottom:14px}
+.q{font-size:1.15rem;font-weight:700;margin-bottom:14px}
+.opt{display:block;width:100%;text-align:left;background:#0f172a;color:var(--text);border:1px solid var(--border);border-radius:12px;padding:14px;margin-bottom:10px;font-size:1rem;cursor:pointer}
+.opt:active,.opt:hover{border-color:var(--primary)}
+.btn{display:block;width:100%;padding:14px;border:none;border-radius:12px;font-size:1rem;font-weight:700;cursor:pointer;margin-top:10px}
+.btn-p{background:var(--primary);color:#0f172a}
+.btn-s{background:#334155;color:var(--text)}
+.btn-ok{background:var(--ok);color:#052e16}
+.progress{height:6px;background:#0f172a;border-radius:99px;overflow:hidden;margin-bottom:14px}
+.progress i{display:block;height:100%;background:var(--primary);width:0;transition:width .3s}
+textarea{width:100%;background:#0f172a;color:var(--text);border:1px solid var(--border);border-radius:12px;padding:12px;font-size:1rem;min-height:84px;resize:vertical;margin-bottom:6px;outline:none}
+textarea:focus{border-color:var(--primary)}
+.hint{color:var(--muted);font-size:.85rem}
+.res-title{font-size:1.25rem;font-weight:800;margin-bottom:6px}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:99px;margin-bottom:10px}
+.tag-ok{background:rgba(34,197,94,.15);color:var(--ok)}
+.tag-warn{background:rgba(245,158,11,.15);color:var(--warn)}
+.tag-bad{background:rgba(239,68,68,.15);color:var(--bad)}
+.sec{font-weight:700;color:var(--primary);margin:14px 0 6px}
+ol.steps{padding-left:0;list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:10px 10px 10px 46px;background:#0f172a;border:1px solid var(--border);border-radius:12px;margin-bottom:8px}
+ol.steps li::before{content:counter(s);position:absolute;left:10px;top:10px;width:26px;height:26px;border-radius:50%;background:var(--primary);color:#0f172a;font-weight:800;text-align:center;line-height:26px;font-size:.9rem}
+.note{background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.4);color:#fbbf24;padding:10px 12px;border-radius:12px;margin:10px 0;font-size:.92rem}
+.say{background:#0f172a;border:1px dashed var(--primary);border-radius:12px;padding:12px;font-size:.95rem;white-space:pre-wrap}
+.row{display:flex;gap:8px}.row .btn{margin-top:10px}
+.hidden{display:none}
+</style>
 </head>
 <body>
+<header>
+  <h1>📶 Wi-Fi Мастер</h1>
+  <p>Ответьте на пару вопросов — и мы подскажем, в чём дело и что делать</p>
+</header>
+<main>
+  <div id="app"></div>
+</main>
+<noscript><main><div class="card">Для работы мастера включите JavaScript в браузере.</div></main></noscript>
+<script>
+var R = {
+power:{tag:'ok',title:'Роутер не получает питание',why:'Роутер выключен, блок питания не вставлен или розетка не работает. Без питания Wi-Fi не будет.',steps:['Проверьте, что блок питания плотно вставлен в роутер и в розетку.','Включите роутер кнопкой питания (ON/OFF) на задней панели, если она есть.','Попробуйте другую розетку или удлинитель — проверьте, горит ли там, например, лампа.','Если лампочки не загорелись, подождите 1 минуту и проверьте ещё раз.'],bad:'Роутер не включается ни в одной розетке. Скорее всего, неисправен блок питания или сам роутер.'},
+reboot:{tag:'ok',title:'Сбой в работе роутера',why:'Роутер включён, но завис или потерял связь с провайдером. Это самая частая причина, и она решается перезагрузкой.',steps:['Выньте блок питания роутера из розетки (не нажимайте кнопку Reset!).','Подождите 30 секунд.','Включите роутер и подождите 3–5 минут, пока лампочки перестанут мигать.','Если у вас есть отдельный белый или чёрный аппарат от провайдера (ONT), сначала перезагрузите его, подождите 3 минуты, затем роутер.','Проверьте интернет на телефоне или ноутбуке.'],bad:'Интернета нет после перезагрузки. Возможна авария на линии, блокировка за неуплату или неверные настройки.'},
+line:{tag:'warn',title:'Нет сигнала от провайдера',why:'Роутер работает, но не видит интернет от провайдера: возможно, отошёл или повреждён кабель, либо идёт авария на линии.',steps:['Проверьте, что кабель провайдера плотно вставлен в роутер (порт WAN/Internet — обычно отдельного цвета) и в стене или аппарате ONT.','Осмотрите кабель: нет ли перегибов, пережатий и перегрызенных мест (кошки, двери, мебель).','Проверьте баланс или оплату услуги в личном кабинете или приложении провайдера.','Перезагрузите роутер и ONT (выньте из розетки на 30 секунд).','Если на ONT горит красным лампа LOS или не горит PON — обрыв оптоволокна, нужен мастер.'],note:'Безопасность: никогда не смотрите в торец оптического кабеля и разъёма — луч может повредить глаза. Не сгибайте оптоволокно резко.',bad:'Красная лампа не гаснет или кабель повреждён. Нужна заявка на ремонт.'},
+one:{tag:'ok',title:'Проблема только на одном устройстве',why:'Роутер и интернет в порядке — сбой в самом телефоне, ноутбуке или планшете.',steps:['Выключите и включите Wi-Fi на устройстве, затем режим «В самолёте» вкл. и выкл.','Перезагрузите устройство.','В настройках Wi-Fi выберите вашу сеть → «Забыть сеть» → подключитесь заново и введите пароль.','Проверьте дату и время на устройстве (должны быть актуальны).','На ноутбуке обновите драйвер Wi-Fi или попробуйте подключить другой адаптер.'],bad:'Устройство не подключается даже после этого. Возможна неисправность его Wi-Fi-модуля — обратитесь в сервис.'},
+slow:{tag:'ok',title:'Роутер перегружен или сбоит',why:'Со временем роутер «забивается» и тормозит, особенно если он включён месяцами.',steps:['Перезагрузите роутер: выньте из розетки на 30 секунд и включите.','Отключите от Wi-Fi лишние устройства и закройте торренты, облачные загрузки и обновления.','Поставьте роутер на открытое место, не в шкаф и не рядом с микроволновкой.','Проверьте скорость на speedtest.net, сначала рядом с роутером, затем в нужной комнате.'],bad:'Скорость не растёт. Сравните её с тарифом и подключите ноутбук к роутеру кабелем — результат нужен специалисту.'},
+slowline:{tag:'warn',title:'Низкая скорость по линии провайдера',why:'Если и по кабелю медленно, то проблема не в Wi-Fi: ограничение тарифа, плохой кабель или загрузка у провайдера.',steps:['Подключите ноутбук к роутеру сетевым кабелем и проверьте скорость на speedtest.net.','Сверьте результат со скоростью тарифа в договоре.','Если порт или кабель старый, замените кабель между роутером и ПК на новый.','Закройте на всех устройствах загрузки, видеозвонки и обновления.','Позвоните провайдеру и назовите результаты замеров.'],bad:'Скорость по кабелю в несколько раз ниже тарифа. Это повод для заявки провайдеру.'},
+far:{tag:'ok',title:'Сигнал не доходит до дальней комнаты',why:'Стены (особенно бетонные), зеркала и техника гасят Wi-Fi. Чем дальше, тем слабее связь.',steps:['Переставьте роутер ближе к центру квартиры, на высоту 1–1,5 м, подальше от металла, зеркал и микроволновки.','Поставьте антенны вертикально (если они поворачиваются).','В дальних комнатах подключайтесь к сети 5 ГГц только вблизи роутера, а в дальних — к 2.4 ГГц (она «пробивает» стены лучше).','Если не помогло — понадобится усилитель: Wi-Fi-репитер или mesh-система. Лучше — вторая точка доступа, подключённая кабелем.'],bad:'Пока ничего не улучшилось. Вам нужна дополнительная точка Wi-Fi — обратитесь к мастеру.'},
+evening:{tag:'ok',title:'Вечерняя перегрузка',why:'Вечером Wi-Fi в доме перегружен: соседские сети мешают друг другу, а в сети провайдера много пользователей.',steps:['Подключитесь к сети 5 ГГц (её имя обычно заканчивается на 5G), если устройство её поддерживает.','Перезагрузите роутер.','Уменьшите нагрузку в семье: отложите большие загрузки и обновления на ночь.','Позвоните провайдеру и сообщите, что скорость падает именно вечером — это поможет выявить перегрузку линии.'],bad:'В 5 ГГц проблем нет, а в 2.4 ГГц тормозит — нужно сменить канал; обратитесь к мастеру.'},
+many:{tag:'ok',title:'Слишком много устройств',why:'Телефоны, ТВ, камеры, колонки и компьютеры делят одну сеть. Слабый роутер перестаёт справляться.',steps:['Выключите неиспользуемые устройства или отключите их от Wi-Fi.','Подключите ТВ и компьютер к роутеру кабелем — это снимет нагрузку с Wi-Fi.','Распределите устройства между 2.4 и 5 ГГц.','Если семья большая, а роутер старый (5+ лет), возможна замена на модель с Wi-Fi 6.'],bad:'Тормозит при любом числе устройств — вероятно, роутер устарел.'},
+drops:{tag:'warn',title:'Нестабильная работа Wi-Fi',why:'Соседние сети, плохое питание, перегрев или слабый сигнал заставляют Wi-Fi пропадать.',steps:['Проверьте, что блок питания не греется и вставлен плотно; не накрывайте роутер.','Поставьте роутер повыше, подальше от стен и техники.','Перезагрузите роутер.','Проверьте, пропадает ли и кабельная связь. Если да, проблема в линии провайдера, а не в Wi-Fi.','Для 2.4 ГГц — попросите мастера выбрать канал 1, 6 или 11.'],bad:'Wi-Fi пропадает каждый день. Нужна заявка — возможна неисправность роутера или блока питания.'},
+micro:{tag:'ok',title:'Помехи от бытовой техники',why:'Микроволновка, радионяня и Bluetooth-колонки работают на той же частоте (2.4 ГГц) и «глушат» Wi-Fi.',steps:['Отодвиньте роутер от микроволновки хотя бы на 2–3 метра.','Переключите телефон и ноутбук на сеть 5 ГГц.','Отключите Bluetooth-устройства рядом с роутером, если они не нужны.','Попробуйте поставить роутер на другой уровень (выше или в другой комнате).'],bad:'Помехи остаются. Попросите мастера сменить канал Wi-Fi.'},
+off:{tag:'warn',title:'Wi-Fi на роутере выключен или завис',why:'Радиомодуль роутера может быть выключен кнопкой, расписанием или сбоем.',steps:['Посмотрите на роутер: есть ли лампочка Wi-Fi? Если она не горит — нажмите кнопку Wi-Fi или WLAN на корпусе (иногда её нужно подержать 2–3 секунды).','Перезагрузите роутер: питание на 30 секунд из розетки.','Подождите 3 минуты и обновите список сетей.','Подключитесь по кабелю и откройте настройки роутера (адрес написан на наклейке снизу): проверьте, включён ли Wi-Fi.'],bad:'Сеть не появилась. Возможна поломка радиомодуля — нужна диагностика.'},
+g5:{tag:'ok',title:'Устройство не видит 5 ГГц',why:'Не все устройства поддерживают 5 ГГц, а ряд каналов может быть недоступен.',steps:['Проверьте в описании телефона или ноутбука, есть ли поддержка Wi-Fi 5 ГГц (802.11ac / Wi-Fi 5, 6).','Подойдите ближе к роутеру: 5 ГГц плохо проходит через стены.','Перезагрузите роутер и Wi-Fi на устройстве.','Если устройство старое — используйте сеть 2.4 ГГц.'],bad:'Устройство поддерживает 5 ГГц, но не видит — попросите мастера сменить канал на 36–48 или 149–165.'},
+client:{tag:'ok',title:'Проблема в вашем устройстве',why:'Другие устройства видят сеть, значит роутер в порядке. Не работает Wi-Fi-модуль или настройки устройства.',steps:['Проверьте, не включён ли режим «В самолёте».','Выключите и включите Wi-Fi, перезагрузите устройство.','Забудьте сеть и подключитесь заново.','На ноутбуке: Win+X → Диспетчер устройств → Сетевые адаптеры → включить Wi-Fi-адаптер, обновить драйвер.','Сбросьте сетевые настройки (на телефоне: Настройки → Сброс → Сброс сети).'],bad:'Устройство не видит ни одной сети — вероятен аппаратный сбой, нужен сервис.'},
+hidden:{tag:'ok',title:'Сеть скрыта или имя изменено',why:'Если в настройках отключено вещание имени, сеть не видна в списке, но работает.',steps:['Проверьте, не изменилось ли имя сети (оно написано на наклейке роутера).','Выберите «Другая сеть» или «Добавить сеть» в списке Wi-Fi и введите точное имя и пароль с наклейки.','Если вы или мастер ранее скрывали сеть, включите вещание SSID в настройках роутера.'],bad:'Имя сети неизвестно — сделайте сброс по инструкции мастера.'},
+pass:{tag:'ok',title:'Неверный пароль или сбой подключения',why:'Пароль введён неверно, изменён, либо устройство «помнит» старые данные. Иногда роутер не выдаёт устройству адрес.',steps:['Посмотрите пароль на наклейке на роутере (Wi-Fi Password / Key / PIN) и введите его заново, внимательно: заглавные и строчные буквы различаются.','Выберите сеть → «Забыть сеть» → подключитесь заново.','Перезагрузите роутер и устройство.','Если пароль меняли — спросите у того, кто настраивал, либо сбросьте роутер у мастера.','Проверьте, нет ли на роутере лимита устройств или фильтра по MAC — попросите мастера отключить.'],note:'Не нажимайте Reset на роутере без необходимости: он сотрёт настройки провайдера, и интернет перестанет работать.',bad:'Пароль верный, но подключение не идёт — нужна проверка настроек роутера.'},
+iptvcab:{tag:'warn',title:'Проблема с приставкой по кабелю',why:'При кабельном подключении сбои обычно связаны с роутером, портом приставки или настройками IPTV.',steps:['Проверьте, что кабель приставки вставлен в нужный порт (на роутере иногда помечен IPTV) и в порт приставки.','Проверьте, не зажат ли кабель дверью, не стоит ли на кабеле мебель, не погрызен ли кабель животными.','Перезагрузите приставку и роутер.','Замените кабель между приставкой и роутером.','Проверьте, работает ли интернет на других устройствах.'],bad:'Приставка не работает, а интернет в порядке — нужна проверка настроек IPTV провайдером.'},
+iptvwifi:{tag:'ok',title:'ТВ-приставка по Wi-Fi показывает с помехами',why:'Телевидение по Wi-Fi очень чувствительно к помехам: картинка рассыпается и замирает.',steps:['Подключите приставку к роутеру сетевым кабелем — самый надёжный способ.','Если кабель не протянуть, используйте сеть 5 ГГц и поставьте приставку ближе к роутеру.','Перезагрузите приставку и роутер.','Уберите рядом с приставкой микроволновку и другие помехи.'],bad:'Проблема остаётся — попросите мастера включить IGMP Snooping и проложить кабель.'},
+sites:{tag:'ok',title:'Не открываются отдельные сайты или приложения',why:'Не всё в интернете «лежит» у вас: сайт может быть недоступен, либо дело в DNS, VPN или блокировке.',steps:['Проверьте этот сайт на другом устройстве и через мобильный интернет (отключив Wi-Fi).','Отключите VPN и прокси, если они включены.','Перезагрузите роутер.','Если сайт открывается через мобильный интернет, а через Wi-Fi нет — сообщите провайдеру, что не открываются отдельные ресурсы.'],bad:'Не открывается даже при мобильном интернете — проблема на стороне сайта, подождите.'},
+iot:{tag:'ok',title:'Умные устройства подключаются только к 2.4 ГГц',why:'Лампочки, розетки и камеры почти всегда работают только на 2.4 ГГц и не понимают сложные пароли или новый тип защиты.',steps:['Подключите телефон, через который настраиваете устройство, к сети 2.4 ГГц.','Если сеть одна на оба диапазона, попросите мастера разделить имена (например, Home и Home_5G).','Не используйте в имени и пароле кириллицу и необычные символы.','Поднесите устройство ближе к роутеру на время настройки.','Подключите устройство повторно через приложение производителя.'],bad:'Всё ещё не подключается. Нужна настройка роутера под IoT: WPA2, 2.4 ГГц, канал 1–11.'}
+};
 
-<div class="wrap">
-    
-    <div class="author-banner">
-        <span>✨ <strong>Литературный дизайн:</strong> сайт создан поэтом и писателем, автором притчи «Мнемосида»</span>
-        <a href="https://ramobinyah.art" target="_blank" class="author-btn">Познакомиться с автором →</a>
-    </div>
+var T = {
+start:{q:'Что у вас случилось?',opts:[['🚫 Интернета нет совсем','a'],['🐢 Интернет медленный','b'],['🔄 Wi-Fi пропадает','c'],['👻 Не вижу свою сеть Wi-Fi','d'],['🔑 Не подключается / пишет «неверный пароль»','r:pass'],['📏 Плохо ловит в дальней комнате','r:far'],['📺 Не работает ТВ-приставка','t'],['🌐 Не открывается один сайт или приложение','r:sites'],['🏠 Умная техника не подключается','r:iot']]},
+a:{q:'Работает ли интернет хоть на одном устройстве?',opts:[['Нет, ни на одном','a2'],['Работает на других, не работает на одном','r:one'],['Пишет «подключено, без интернета»','a2']]},
+a2:{q:'Посмотрите на роутер. Что с лампочками?',opts:[['Все лампочки погашены','r:power'],['Горит или мигает красная лампа, или лампа «Интернет/WAN» не горит','r:line'],['Лампочки горят как обычно','r:reboot']]},
+b:{q:'Когда интернет тормозит?',opts:[['Везде и всегда','b2'],['Только далеко от роутера','r:far'],['Вечером','r:evening'],['Только на одном устройстве','r:one'],['Когда дома много народу','r:many']]},
+b2:{q:'Проверьте скорость по кабелю (ноутбук подключён к роутеру проводом). Как?',opts:[['По кабелю тоже медленно','r:slowline'],['Кабеля нет или не проверял(а)','r:slow']]},
+c:{q:'Как часто Wi-Fi пропадает?',opts:[['Периодически, без видимой причины','r:drops'],['Когда включаю микроволновку или Bluetooth','r:micro'],['Только в дальней комнате','r:far'],['Только на одном устройстве','r:one']]},
+d:{q:'Видят ли вашу сеть другие устройства?',opts:[['Нет, не видит никто','r:off'],['Не вижу только диапазон 5 ГГц (5G)','r:g5'],['Другие видят, а моё нет','r:client'],['Не могу найти нужное имя сети','r:hidden']]},
+t:{q:'Как приставка подключена к роутеру?',opts:[['По кабелю','r:iptvcab'],['По Wi-Fi','r:iptvwifi']]}
+};
 
-    <div class="top-bar">
-        <span>Елена Смирнова | Репетитор</span>
-        <div class="top-contacts">
-            <a href="tel:+79990000000">📞 +7 (999) 000-00-00</a>
-            <a href="#contact" style="background-color: #D97706; padding: 6px 14px; border-radius: 6px;">Записаться</a>
-        </div>
-    </div>
+var KEYS = [
+['r:pass',['пароль','парол','неверн','не подключ','не коннект','не соединя','не цепляет','ошибка подключ','аутентиф','получение ip']],
+['d',['не вижу','не видно','не видит','не отображ','не находит','пропала сеть','пропал wi','пропал вай','нет сети','скрыт','не появ','нет wi','нет вай','вай-фай нет','вайфай нет']],
+['t',['приставк','iptv','ip-tv','телевиз','телевизор','тв ','тв.','тв,','каналы','картинк','рассыпа','фриз','замирает']],
+['r:iot',['умн','лампоч','розетк','камер','колонк','алис','пылесос','чайник','датчик','термостат','iot','яндекс станц']],
+['r:sites',['сайт','приложен','не открыва','не грузит','не загружа','ютуб','youtube','телеграм','ватсап','whatsapp']],
+['r:far',['дальн','спальн','комнат','стен','не ловит','плохо ловит','слабый сигнал','слабо ловит','слабый вай','слабый wi','другой этаж','на кухне','в коридоре','балкон','на даче']],
+['r:micro',['микроволн','свч','блютуз','bluetooth','радионян']],
+['c',['пропад','обрыва','обрыв','отваливает','отключается','рвётся','рвется','вылетает','отпадает','сбрасывает','дропает','нестабильн','то есть то нет']],
+['r:many',['много устройств','много людей','много народу','вся семья','все дома']],
+['r:evening',['вечером','по вечерам','вечер']],
+['b',['медлен','тормоз','скорост','лаг','пинг','задержк','долго грузит','долго загруж','зависает','буферизац','низкая']],
+['a',['нет интернет','не работает интернет','без интернета','интернета нет','интернет не работает','интернет пропал','нет доступа','нет связи','не работает вай','не работает wi','не работает вайфай','не работает wifi','не работает']]
+];
 
-    <div class="hero-block hero-flex">
-        <div>
-            <h1>Понятный русский язык без скучной зубрёжки</h1>
-            <p>Индивидуальные онлайн-занятия для учеников 5–11 классов. Подготовка к ЕГЭ на 85+ баллов, ОГЭ на «5» и повышение школьной успеваемости.</p>
-            <a href="#contact" class="btn">Записаться на бесплатный пробный урок</a>
-        </div>
-        <div class="hero-photo">
-            <img src="https://unsplash.com" alt="Фото репетитора">
-        </div>
-    </div>
+var app = document.getElementById('app');
+var hist = [];
 
-    <div class="grid">
-        <div class="card">
-            <h3>5–8 классы</h3>
-            <p>Закрытие пробелов по орфографии и пунктуации, помощь с домашними заданиями и ВПР.</p>
-            <div class="price">1 500 ₽ / 60 мин</div>
-            <a href="#contact" class="btn">Выбрать</a>
-        </div>
+function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]});}
 
-        <div class="card">
-            <h3>Подготовка к ОГЭ (9 класс)</h3>
-            <p>Подготовка к итоговому собеседованию, тестам ФИПИ, сжатому изложению и сочинению.</p>
-            <div class="price">1 800 ₽ / 60 мин</div>
-            <a href="#contact" class="btn">Выбрать</a>
-        </div>
+function showStart(){
+  hist = [];
+  var h = '<div class="card"><div class="q">✍️ Опишите проблему своими словами</div>' +
+    '<textarea id="free" placeholder="Например: в спальне плохо ловит Wi-Fi, а на кухне всё нормально"></textarea>' +
+    '<div class="hint">Либо выберите вариант ниже — мастер зададёт несколько простых вопросов.</div><div id="nomatch"></div>' +
+    '<button class="btn btn-p" id="go">Найти причину</button></div>';
+  h += '<div class="card">' + node('start') + '</div>';
+  app.innerHTML = h;
+  function run(){
+    var box = document.getElementById('free');
+    var t = ' ' + box.value.toLowerCase().replace(/ё/g,'е') + ' ';
+    if (!box.value.trim()){ box.focus(); return; }
+    var best = null, bestScore = 0;
+    for (var i=0;i<KEYS.length;i++){
+      var score = 0;
+      for (var j=0;j<KEYS[i][1].length;j++){
+        var w = KEYS[i][1][j].replace(/ё/g,'е');
+        if (t.indexOf(w) !== -1) score += w.length;
+      }
+      if (score > bestScore){ bestScore = score; best = KEYS[i][0]; }
+    }
+    var msg = document.getElementById('nomatch');
+    if (!best){
+      msg.innerHTML = '<div class="note">Не получилось точно понять описание. Пожалуйста, выберите подходящий вариант из списка ниже.</div>';
+      msg.scrollIntoView({behavior:'smooth'});
+      return;
+    }
+    go(best);
+  }
+  document.getElementById('go').onclick = run;
+  bindOpts();
+}
 
-        <div class="card">
-            <h3>Подготовка к ЕГЭ (10–11 классы)</h3>
-            <p>Разбор всех ловушек теста, подготовка к итоговому сочинению и сочинению ЕГЭ по критериям.</p>
-            <div class="price">2 200 ₽ / 60 мин</div>
-            <a href="#contact" class="btn">Выбрать</a>
-        </div>
-    </div>
+function node(id){
+  var n = T[id], h = '<div class="q">' + esc(n.q) + '</div>';
+  for (var i=0;i<n.opts.length;i++) h += '<button class="opt" data-n="' + n.opts[i][1] + '">' + esc(n.opts[i][0]) + '</button>';
+  return h;
+}
 
-    <div class="hero-block">
-        <h2>О преподавателе</h2>
-        <p>Дипломированный филолог (МГУ) с опытом работы 8 лет. Средний балл учеников на ЕГЭ — 87. Объясняю правила через логику и понятные схемы без зубрёжки.</p>
-    </div>
+function bindOpts(){
+  var els = document.querySelectorAll('.opt');
+  for (var i=0;i<els.length;i++) els[i].onclick = function(){ go(this.getAttribute('data-n')); };
+}
 
-    <div class="grid">
-        <div class="card">
-            <span class="score-tag">ЕГЭ: 94 балла</span>
-            <h3>Артём К., 11 класс</h3>
-            <p>«Пришёл в сентябре с 52 баллами. Елена объяснила пунктуацию так, что я перестал ставить запятые наугад. Сочинение написал на максимум!»</p>
-        </div>
+function go(target, fromText){
+  hist.push(target);
+  if (target.indexOf('r:') === 0){ showResult(target.slice(2)); return; }
+  var depth = Math.min(hist.length, 3);
+  var h = '<div class="progress"><i style="width:' + (depth*30) + '%"></i></div><div class="card">' + node(target) + '</div>' +
+    '<div class="row"><button class="btn btn-s" id="back">← Назад</button><button class="btn btn-s" id="home">В начало</button></div>';
+  app.innerHTML = h;
+  bindOpts();
+  document.getElementById('back').onclick = function(){ hist.pop(); var prev = hist.pop(); if (prev){ go(prev); } else showStart(); };
+  document.getElementById('home').onclick = showStart;
+  window.scrollTo(0,0);
+}
 
-        <div class="card">
-            <span class="score-tag">ОГЭ: 32 из 33 («5»)</span>
-            <h3>Марина (мама 9-классницы)</h3>
-            <p>«Дочь боялась даже начинать писать изложения. За полгода занятий появилась уверенность, оценки в школе выровнялись, экзамен сдали на пятёрку.»</p>
-        </div>
-    </div>
+function showResult(id){
+  var r = R[id], tagTxt = {ok:'Можно исправить самому',warn:'Возможно, нужна помощь провайдера',bad:'Нужен мастер'}[r.tag];
+  var h = '<div class="progress"><i style="width:100%"></i></div><div class="card">' +
+    '<span class="tag tag-' + r.tag + '">' + tagTxt + '</span>' +
+    '<div class="res-title">' + esc(r.title) + '</div>' +
+    '<div class="sec">В чём дело</div><p>' + esc(r.why) + '</p>' +
+    '<div class="sec">Что сделать — по порядку</div><ol class="steps">';
+  for (var i=0;i<r.steps.length;i++) h += '<li>' + esc(r.steps[i]) + '</li>';
+  h += '</ol>';
+  if (r.note) h += '<div class="note">⚠️ ' + esc(r.note) + '</div>';
+  h += '<button class="btn btn-ok" id="ok">✅ Помогло</button><button class="btn btn-s" id="nope">❌ Не помогло</button></div>' +
+    '<div id="after"></div>' +
+    '<button class="btn btn-s" id="again">Начать заново</button>';
+  app.innerHTML = h;
+  document.getElementById('ok').onclick = function(){ document.getElementById('after').innerHTML = '<div class="card"><div class="res-title">🎉 Отлично!</div><p>Рады, что всё заработало. Если проблема вернётся, запустите мастер ещё раз.</p></div>'; };
+  document.getElementById('nope').onclick = function(){
+    var say = 'Здравствуйте! Мой договор №____ , адрес: ____ .\nПроблема: ' + r.title + '.\nЧто уже сделал(а): перезагрузил(а) роутер, выполнил(а) шаги по инструкции.\nРезультат: ' + r.bad + '\nПрошу проверить линию и оборудование.';
+    document.getElementById('after').innerHTML = '<div class="card"><div class="res-title">Что делать дальше</div><p>' + esc(r.bad) + '</p>' +
+      '<div class="sec">Позвоните провайдеру и скажите</div><div class="say">' + esc(say) + '</div>' +
+      '<div class="sec">Подготовьте заранее</div><ol class="steps"><li>Номер договора и адрес.</li><li>Какие лампочки горят на роутере и на ONT (особенно красные).</li><li>Результат проверки скорости (speedtest.net) или сфотографируйте экран.</li></ol>' +
+      '<div class="note">Не разбирайте роутер и не нажимайте кнопку Reset без указания мастера — настройки провайдера сотрутся.</div></div>';
+    document.getElementById('after').scrollIntoView({behavior:'smooth'});
+  };
+  document.getElementById('again').onclick = showStart;
+  window.scrollTo(0,0);
+}
 
-    <div class="contact-block" id="contact">
-        <h2>Запишитесь на диагностику знаний</h2>
-        <p>Первое занятие (30 минут) — бесплатно. Позвоните мне или напишите в мессенджер:</p>
-        <a href="tel:+79990000000" class="phone-big">📞 +7 (999) 000-00-00</a>
-        <a href="https://t.me" class="btn" style="background-color: #24A1DE;">Написать в Telegram</a>
-        <a href="https://wa.me" class="btn" style="background-color: #25D366;">Написать в WhatsApp</a>
-        <a href="tel:+79990000000" class="btn" style="background-color: #D97706;">Позвонить</a>
-    </div>
-
-    <div class="footer">
-        © 2026 Елена Смирнова — Репетитор по русскому языку | Тел.: <a href="tel:+79990000000">+7 (999) 000-00-00</a><br>
-        Создание сайта: <a href="https://ramobinyah.art" target="_blank">Рамо Бин Ях</a>
-    </div>
-
-</div>
-
+showStart();
+</script>
 </body>
 </html>
